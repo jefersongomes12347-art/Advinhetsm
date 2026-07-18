@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advinhetsm | Jogo de Adivinhar Bandeiras (Flag Quiz)</title>
+<meta name="description" content="Desafie sua mente no Advinhetsm, o jogo de adivinhar bandeiras mais rápido e responsivo. Teste seus conhecimentos e quebre recordes.">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Advinhetsm | Jogo de Adivinhar Bandeiras">
+<meta property="og:description" content="Você consegue acertar todas as bandeiras antes que o tempo acabe? Jogue agora, de graça.">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <section id="screen-menu" class="screen">
+    <h1>🌍 Advinhetsm</h1>
+    <p class="subtitle">Adivinhe a bandeira antes que o tempo acabe</p>
+    <button id="btn-classic" class="btn">Modo Clássico (sem cronômetro)</button>
+    <button id="btn-timed" class="btn btn-secondary">Modo Contra o Tempo</button>
+  </section>
+
+  <section id="screen-loading" class="screen hidden">
+    <p>Carregando rodada…</p>
+  </section>
+
+  <section id="screen-game" class="screen hidden">
+    <div class="hud">
+      <div>Pontos: <span id="hud-score">0</span></div>
+      <div>Combo: <span id="hud-combo">x0</span></div>
+      <div id="hud-lives">❤️❤️❤️</div>
+    </div>
+
+    <div id="flag-display">🏳️</div>
+
+    <div id="timer-container" class="hidden">
+      <div id="timer-bar"></div>
+    </div>
+
+    <div id="options-grid"></div>
+  </section>
+
+  <section id="screen-gameover" class="screen hidden">
+    <h2 id="gameover-title">Fim de jogo</h2>
+    <p>Pontuação final: <span id="gameover-score">0</span></p>
+    <p>XP conquistado: <span id="gameover-xp">0</span></p>
+    <button id="btn-retry" class="btn">Jogar novamente</button>
+    <button id="btn-menu" class="btn btn-secondary">Menu principal</button>
+  </section>
+
+</div>
+
+<script type="module" src="app/main.js"></script>
+</body>
+</html>
